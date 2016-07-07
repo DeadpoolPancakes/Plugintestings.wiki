@@ -20,5 +20,17 @@ copy these includes and insert in to head of file.
 
 
 ###Code additions
-Add
-`ng-app="propertyApp"` to the body tag
+Add `ng-app="propertyApp"` to the body tag
+
+Add `ng-controller="SearchResults"` To the parent where you would like the search results to be displayed
+
+Inside this div add `ng-repeat="RoleId in Property"` to the code you would like repeated for each property in the search results
+
+**eg**
+
+`<div class="row" ng-repeat="RoleId in Property"></div>`
+
+Inside of this add the code for the property itself 
+
+####Images
+`<img class="sprim" width="400" ng-src="{{RoleId.Images[0].Url}}?width=300"/>`
