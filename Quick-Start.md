@@ -2,6 +2,8 @@
 
 Download this repo
 
+###Includes
+
 copy these includes and insert in to head of file.
 
 `<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js"></script>`
@@ -16,5 +18,7 @@ copy these includes and insert in to head of file.
 
 `<link rel="stylesheet" href="css/simplePagination.css">`
 
+
+###Code additions
 Add
 `ng-app="propertyApp"` to the body tag
