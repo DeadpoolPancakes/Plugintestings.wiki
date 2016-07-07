@@ -53,7 +53,7 @@ All that should be needed after Install is general styling/linking to match with
 You can create your own short codes and use them on other Pages but remember if you deactivate or remove the plugin only the 4 pre-installed WP Pages will be removed unless you update the deactivation.php file.
 
 To get Live Agency data to pull through you must enter their API Key and EAID into the ‘Dezrez Settings’ section that appears on the WP Admin sidebar after install. Contact the Agent to get this from them or CC your request in an email with us included, once they reply we can supply the Details.
---
+
 Here is a link to the Documentation for the plugin: http://test.dezrez.com/dezrezwp2/documentation/
 
 Also if you would like to see the page structure and how a Clean WP + Plugin install looks then visit:
