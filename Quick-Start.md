@@ -37,7 +37,9 @@ Inside this div add `ng-repeat="RoleId in Property"` to the code you would like 
 Inside of this add the code for the property itself 
 
 ####Images
-`<img class="sprim" width="400" ng-src="{{RoleId.Images[0].Url}}?width=300"/>`
+`<img ng-src="{{RoleId.Images[0].Url}}?width=300"/>`
+
+Width can be set in the url to pull through smaller images than original size, If left blank the image will be returned at whatever size is uploaded to Rezi.
 
 ###Full Details
 
