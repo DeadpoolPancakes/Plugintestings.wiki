@@ -5,10 +5,11 @@ Simple pagination is a js file that is integrated in the Rezi plugin that adds t
 
 ##Includes
 SimplePagination.js
+
 SimplePagination.css
 
 ##How it works
-Script used to call pagination function
+This is the script used to call pagination function, Already included in the search.js file
 `$('#pages').pagination({
 items: data.TotalCount,
 itemsOnPage: data.PageSize,
