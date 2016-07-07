@@ -39,4 +39,6 @@ Inside of this add the code for the property itself
 ####Images
 `<img class="sprim" width="400" ng-src="{{RoleId.Images[0].Url}}?width=300"/>`
 
+###Full Details
 
+Add `ng-controller="FullDetails"` to the parent element of where you would like to display the property full details
