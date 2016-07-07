@@ -19,8 +19,12 @@ copy these includes and insert in to head of file.
 `<link rel="stylesheet" href="css/simplePagination.css">`
 
 
-###Code additions
+###All
+
 Add `ng-app="propertyApp"` to the body tag
+
+
+###Search Results
 
 Add `ng-controller="SearchResults"` To the parent where you would like the search results to be displayed
 
@@ -34,3 +38,5 @@ Inside of this add the code for the property itself
 
 ####Images
 `<img class="sprim" width="400" ng-src="{{RoleId.Images[0].Url}}?width=300"/>`
+
+
