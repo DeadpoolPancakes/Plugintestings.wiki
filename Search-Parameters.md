@@ -18,3 +18,9 @@
 ###Additional Parameters
 
 `IncludeSTC:true,`
+
+`PropertyTypes:["House"],`
+
+`RoleTypes:["Selling", "Letting"],`
+
+`Tags:["Example Tag"],`
