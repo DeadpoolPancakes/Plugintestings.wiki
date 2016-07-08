@@ -14,7 +14,7 @@ A valid login to Rezi
 
 Open postman
 
-Import the collection attached
+Import the collection Postman Files\API%20KEY.postman_collection.json
 
 Login to Rezi
 
