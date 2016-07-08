@@ -14,3 +14,7 @@
 `PageSize:10,`
 
 `MarketingFlags: ["ApprovedForMarketingWebsite"]`
+
+###Additional Parameters
+
+`IncludeSTC:true,`
