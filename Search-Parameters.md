@@ -24,3 +24,9 @@
 `RoleTypes:["Selling", "Letting"],`
 
 `Tags:["Example Tag"],`
+
+`SortyBy:0`
+
+`SortOrder:0`
+
+`Address: "street address"`
