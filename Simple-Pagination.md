@@ -30,4 +30,4 @@ cssStyle: 'light-theme'
 
 `hrefTextSuffix: '&proptype=&priceorder=&minprice='+MiniPrice+'&maxprice='+MaxiPrice+'&bedrooms='+MinBed+'',`
 
-You will need to change these parameters to match the information you are receiving from the search form for the particular site. It does have standard ones set in the js file but these may need to be modified.
+You will need to change these variables to match the information you are receiving from the search form for the particular site. It does have standard ones set in the js file but these may need to be modified.
