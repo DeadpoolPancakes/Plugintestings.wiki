@@ -23,3 +23,11 @@ cssStyle: 'light-theme'
 `itemsOnPage: data.PageSize,` where `data.PageSize` is the number of items to display per page
 
 `cssStyle: 'light-theme'` where `'light-theme'` is the desired theme to be set for the pagination items.
+
+##Additional requirements
+
+`hrefTextPrefix: '?page=',`
+
+`hrefTextSuffix: '&proptype=&priceorder=&minprice='+MiniPrice+'&maxprice='+MaxiPrice+'&bedrooms='+MinBed+'',`
+
+You will need to change these parameters to match the information you are receiving from the search form for the particular site. It does have standard ones set in the js file but these may need to be modified.
